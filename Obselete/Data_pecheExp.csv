@@ -1,0 +1,69 @@
+nomLatin,nomEspece,1940,1950,1960,1970,1980,1990,2000,2010,2020,exotiqueMELCCFP,statutMELCCFP,interetPeche,tailleMin,tailleMax
+Acipenser fulvescens,Esturgeon jaune,451,535,80,150,256,188,377,388,254,non,précaire,Élevé,515,1357
+Acipenser oxyrinchus,Esturgeon noir,351,77,22,2,1,7,,1,,non,précaire,Moyen,955,1510
+Alosa aestivalis,Alose d'été,,,,,,,1,,,oui,,Faible,260,300
+Alosa pseudoharengus,Gaspareau,,,6,282,273,51,75,89,171,non,,Faible,98,208
+Alosa sapidissima,Alose savoureuse,5,,96,125,121,238,719,631,348,non,précaire,Élevé,108,612
+Ambloplites rupestris,Crapet de roche,,,,144,469,598,582,136,65,non,,Moyen,105,212
+Ameiurus nebulosus,Barbotte brune,24,,13,252,283,180,120,20,19,non,,Moyen,224,300
+Amia calva,Poisson-castor,,,1,6,29,26,5,4,1,non,,Faible,285,774
+Anguilla rostrata,Anguille d'Amérique,210,442,117,910,1567,1194,937,611,230,non,précaire,Aucun,100,950
+Aplodinotus grunniens,Malachigan,,,,13,36,89,54,27,45,non,,Faible,372,562
+Carassius auratus,Poisson rouge,,,,,1,1,1,,,oui,,Aucun,178,252
+Carpiodes cyprinus,Couette,,,,16,33,54,19,25,20,non,,Aucun,114,533
+Catostomus catostomus,Meunier rouge,,,,1611,3029,2415,1523,1546,591,non,,Aucun,184,496
+Catostomus commersonii,Meunier noir,,,,571,1342,2153,2137,1412,806,non,,Aucun,293,450
+Coregonus artedi,Cisco de lac,,,,,,,,,3,non,précaire,Moyen,155,300
+Coregonus clupeaformis,Grand corégone,42,4,33,379,1167,1595,998,376,98,non,,Moyen,214,448
+Cottus bairdii,Chabot tacheté,,,,,,,2,1,,non,,Aucun,40,115
+Cottus ricei,Chabot à tête plate,,,,,,1,,,,non,,Aucun,50,70
+Cyprinus carpio,Carpe commune,53,67,21,774,476,670,437,234,23,oui,,Moyen,177,750
+Dorosoma cepedianum,Alose à gésier,,,,236,243,141,58,14,8,oui,,Faible,155,433
+Esox lucius,Grand brochet,50,44,,671,1342,355,100,57,31,non,,Élevé,461,776
+Esox masquinongy,Maskinongé,,,,34,103,66,27,17,12,non,,Élevé,245,1128
+Esox niger,Brochet maillé,,,1,,,,,,,non,précaire,Moyen,310,500
+Etheostoma nigrum,Raseux-de-terre noir,,,,,4,,6,,,non,,Aucun,27,68
+Fundulus diaphanus,Fondule barré,,,1,16,,4,8,2,,non,,Aucun,44,104
+Gasterosteus aculeatus,Épinoche à trois épines,,,,8,29,29,30,10,1,non,,Aucun,39,100
+Hiodon tergisus,Laquaiche argentée,,1,9,210,247,114,146,152,144,non,,Moyen,263,354
+Ichthyomyzon fossor,Lamproie du Nord,,,,171,670,147,21,26,,non,précaire,Interdit,127,140
+Ichthyomyzon unicuspis,Lamproie argentée,,,3,2,,8,29,20,22,non,précaire,Aucun,188,315
+Ictalurus punctatus,Barbue de rivière,418,798,167,719,2141,2579,2635,2233,1142,non,,Moyen,325,676
+Labidesthes sicculus,Crayon d'argent,,,,,,,,,2,non,,Aucun,31,70
+Lepisosteus osseus,Lépisosté osseux,,,2,57,113,104,122,173,90,non,,Faible,750,1163
+Lepomis gibbosus,Crapet-soleil,,,1,79,222,97,24,2,13,non,,Moyen,97,202
+Lepomis macrochirus,Crapet arlequin,,,,,3,1,,4,1,non,,Moyen,178,203
+Lota lota,Lotte,15,,65,666,1318,549,193,233,84,non,,Moyen,293,505
+Luxilus cornutus,Méné à nageoires rouges,,,,,2,9,3,,,non,,Aucun,63,142
+Margariscus margarita,Mulet perlé,,,,6,,,,,,non,,Aucun,75,107
+Microgadus tomcod,Poulamon Atlantique,,,75,722,807,147,100,69,26,non,,Élevé,162,245
+Micropterus dolomieu,Achigan à petite bouche,15,7,11,635,1891,1883,2068,1725,666,non,,Élevé,216,446
+Micropterus salmoides,Achigan à grande bouche,1,,,3,6,7,12,3,,non,,Élevé,94,358
+Morone americana,Baret,,,1,534,508,441,1157,1377,681,non,,Moyen,206,271
+Morone chrysops,Bar blanc,,,1,36,16,10,3,,1,non,,Faible,288,355
+Morone saxatilis,Bar rayé,4,38,2,,1,,77,429,487,non,précaire,Élevé,101,538
+Moxostoma anisurum,Chevalier blanc,,,75,66,141,130,60,50,44,non,,Aucun,400,580
+Moxostoma macrolepidotum,Chevalier rouge,,,97,88,270,1069,1332,1061,504,non,,Aucun,184,496
+Moxostoma valenciennesi,Chevalier jaune,,,,,1,,3,,,non,,Aucun,522,611
+Neogobius melanostomus,Gobie à tâches noires,,,,,,,12,11,10,oui,,Aucun,30,123
+Notemigonus crysoleucas,Méné jaune,,,,3,15,13,29,5,2,non,,Aucun,103,145
+Notropis atherinoides,Méné émeraude,,,,,,,1,,,non,,Aucun,56,87
+Notropis hudsonius,Méné à tâche noire,,,,,,11,29,1,,non,,Aucun,40,120
+Noturus flavus,Chat-fou des rapides,1,,,27,31,17,13,5,1,non,précaire,Aucun,51,200
+Oncorhynchus kisutch,Saumon coho,,,,,1,2,,,,oui,,Élevé,452,712
+Oncorhynchus mykiss,Truite-arc-en-ciel,,,,151,367,227,242,84,10,oui,,Élevé,136,470
+Oncorhynchus tshawytscha,Saumon chinook,,,,,7,1,2,3,,oui,,Élevé,598,1002
+Osmerus mordax,Éperlan arc-en-ciel,426,599,67,345,401,129,105,9,29,non,précaire,Élevé,36,228
+Perca flavescens,Perchaude,,,98,1564,2786,2189,1035,335,90,non,,Élevé,139,232
+Percina caprodes,Fouille-roche zébré,,,56,7,10,24,17,3,2,non,,Aucun,45,135
+Percopsis omiscomaycus,Omisco,,,,,,,7,3,5,non,,Aucun,42,82
+Petromyzon marinus,Lamproie marine,,,4,342,442,219,127,53,24,non,,Aucun,145,800
+Pomoxis nigromaculatus,Marigane noire,,,,297,1674,674,65,234,20,non,,Élevé,76,289
+Salmo salar,Saumon atlantique,,,,14,17,103,89,49,34,non,,Élevé,450,1100
+Salmo trutta,Truite brune,,,,34,114,72,23,3,3,oui,,Élevé,156,639
+Salvelinus fontinalis,Omble de fontaine,,,,31,94,50,22,12,15,non,,Élevé,148,320
+Salvelinus namaycush,Touladi,,,,1,6,1,,1,2,non,,Élevé,340,715
+Sander canadensis,Doré noir,389,337,49,720,1372,1090,1121,733,402,non,,Élevé,277,450
+Sander vitreus,Doré jaune,26,4,110,1563,2786,2888,2354,1751,764,non,,Élevé,272,572
+Semotilus corporalis,Ouitouche,,,,104,131,42,17,,2,non,,Faible,109,320
+Tinca tinca,Tanche,,,,,,,,35,37,oui,,Aucun,170,520

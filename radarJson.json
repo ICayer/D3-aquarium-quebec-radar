@@ -1,0 +1,3798 @@
+[
+  {
+    "nomLatin": "Acipenser oxyrinchus",
+    "nomEspece": "Esturgeon noir",
+    "tailleMin": 955,
+    "tailleMax": 1510,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 351,
+        "x": 370,
+        "y": 330,
+        "r": 2.72,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 77,
+        "x": 370,
+        "y": 303.8,
+        "r": 1.28,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 22,
+        "x": 370,
+        "y": 277.5,
+        "r": 0.68,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 2,
+        "x": 370,
+        "y": 251.3,
+        "r": 0.21,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1,
+        "x": 370,
+        "y": 225,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 7,
+        "x": 370,
+        "y": 198.8,
+        "r": 0.38,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1,
+        "x": 370,
+        "y": 146.3,
+        "r": 0.15,
+        "couleur": "#ef3b2c"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Acipenser fulvescens",
+    "nomEspece": "Esturgeon jaune",
+    "tailleMin": 515,
+    "tailleMax": 1357,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 451,
+        "x": 373.7,
+        "y": 330.2,
+        "r": 3.09,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 535,
+        "x": 376.1,
+        "y": 304,
+        "r": 3.36,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 80,
+        "x": 378.5,
+        "y": 277.9,
+        "r": 1.3,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 150,
+        "x": 381,
+        "y": 251.8,
+        "r": 1.78,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 256,
+        "x": 383.4,
+        "y": 225.6,
+        "r": 2.33,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 188,
+        "x": 385.8,
+        "y": 199.5,
+        "r": 1.99,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 377,
+        "x": 388.2,
+        "y": 173.3,
+        "r": 2.82,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 388,
+        "x": 390.6,
+        "y": 147.2,
+        "r": 2.86,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 254,
+        "x": 393.1,
+        "y": 121.1,
+        "r": 2.32,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Lepisosteus osseus",
+    "nomEspece": "Lépisosté osseux",
+    "tailleMin": 750,
+    "tailleMax": 1163,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 2,
+        "x": 387,
+        "y": 279.1,
+        "r": 0.21,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 57,
+        "x": 391.8,
+        "y": 253.3,
+        "r": 1.1,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 113,
+        "x": 396.6,
+        "y": 227.5,
+        "r": 1.55,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 104,
+        "x": 401.5,
+        "y": 201.7,
+        "r": 1.48,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 122,
+        "x": 406.3,
+        "y": 175.9,
+        "r": 1.61,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 173,
+        "x": 411.1,
+        "y": 150.1,
+        "r": 1.91,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 90,
+        "x": 415.9,
+        "y": 124.3,
+        "r": 1.38,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Esox masquinongy",
+    "nomEspece": "Maskinongé",
+    "tailleMin": 245,
+    "tailleMax": 1128,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 34,
+        "x": 402.5,
+        "y": 255.8,
+        "r": 0.85,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 103,
+        "x": 409.7,
+        "y": 230.5,
+        "r": 1.48,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 66,
+        "x": 416.9,
+        "y": 205.3,
+        "r": 1.18,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 27,
+        "x": 424,
+        "y": 180,
+        "r": 0.76,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 17,
+        "x": 431.2,
+        "y": 154.8,
+        "r": 0.6,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 12,
+        "x": 438.4,
+        "y": 129.5,
+        "r": 0.5,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Salmo salar",
+    "nomEspece": "Saumon atlantique",
+    "tailleMin": 450,
+    "tailleMax": 1100,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 14,
+        "x": 412.9,
+        "y": 259.3,
+        "r": 0.54,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 17,
+        "x": 422.4,
+        "y": 234.8,
+        "r": 0.6,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 103,
+        "x": 431.9,
+        "y": 210.3,
+        "r": 1.48,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 89,
+        "x": 441.3,
+        "y": 185.8,
+        "r": 1.37,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 49,
+        "x": 450.8,
+        "y": 161.4,
+        "r": 1.02,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 34,
+        "x": 460.3,
+        "y": 136.9,
+        "r": 0.85,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Oncorhynchus tshawytscha",
+    "nomEspece": "Saumon chinook",
+    "tailleMin": 598,
+    "tailleMax": 1002,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1980,
+        "valeur": 7,
+        "x": 434.6,
+        "y": 240.2,
+        "r": 0.38,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1,
+        "x": 446.3,
+        "y": 216.7,
+        "r": 0.15,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 2,
+        "x": 458,
+        "y": 193.2,
+        "r": 0.21,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 3,
+        "x": 469.7,
+        "y": 169.7,
+        "r": 0.25,
+        "couleur": "#ef3b2c"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Anguilla rostrata",
+    "nomEspece": "Anguille d'Amérique",
+    "tailleMin": 100,
+    "tailleMax": 950,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 210,
+        "x": 391.1,
+        "y": 336,
+        "r": 2.11,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 442,
+        "x": 404.9,
+        "y": 313.7,
+        "r": 3.06,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 117,
+        "x": 418.7,
+        "y": 291.4,
+        "r": 1.57,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 910,
+        "x": 432.5,
+        "y": 269,
+        "r": 4.38,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1567,
+        "x": 446.3,
+        "y": 246.7,
+        "r": 5.75,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1194,
+        "x": 460.2,
+        "y": 224.4,
+        "r": 5.02,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 937,
+        "x": 474,
+        "y": 202.1,
+        "r": 4.45,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 611,
+        "x": 487.8,
+        "y": 179.8,
+        "r": 3.59,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 230,
+        "x": 501.6,
+        "y": 157.4,
+        "r": 2.2,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Petromyzon marinus",
+    "nomEspece": "Lamproie marine",
+    "tailleMin": 145,
+    "tailleMax": 800,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 4,
+        "x": 425.7,
+        "y": 296.2,
+        "r": 0.29,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 342,
+        "x": 441.6,
+        "y": 275.2,
+        "r": 2.69,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 442,
+        "x": 457.4,
+        "y": 254.3,
+        "r": 3.06,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 219,
+        "x": 473.2,
+        "y": 233.3,
+        "r": 2.15,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 127,
+        "x": 489,
+        "y": 212.4,
+        "r": 1.64,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 53,
+        "x": 504.8,
+        "y": 191.4,
+        "r": 1.06,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 24,
+        "x": 520.7,
+        "y": 170.5,
+        "r": 0.71,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Esox lucius",
+    "nomEspece": "Grand brochet",
+    "tailleMin": 461,
+    "tailleMax": 776,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 50,
+        "x": 396.9,
+        "y": 340.4,
+        "r": 1.03,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 44,
+        "x": 414.6,
+        "y": 321,
+        "r": 0.96,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 671,
+        "x": 450,
+        "y": 282.2,
+        "r": 3.77,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1342,
+        "x": 467.7,
+        "y": 262.8,
+        "r": 5.32,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 355,
+        "x": 485.4,
+        "y": 243.4,
+        "r": 2.74,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 100,
+        "x": 503.1,
+        "y": 224,
+        "r": 1.45,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 57,
+        "x": 520.7,
+        "y": 204.6,
+        "r": 1.1,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 31,
+        "x": 538.4,
+        "y": 185.2,
+        "r": 0.81,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Amia calva",
+    "nomEspece": "Poisson-castor",
+    "tailleMin": 285,
+    "tailleMax": 774,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 1,
+        "x": 438.4,
+        "y": 307.7,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 6,
+        "x": 457.8,
+        "y": 290,
+        "r": 0.36,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 29,
+        "x": 477.2,
+        "y": 272.3,
+        "r": 0.78,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 26,
+        "x": 496.6,
+        "y": 254.6,
+        "r": 0.74,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 5,
+        "x": 516,
+        "y": 236.9,
+        "r": 0.33,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 4,
+        "x": 535.4,
+        "y": 219.3,
+        "r": 0.29,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 1,
+        "x": 554.8,
+        "y": 201.6,
+        "r": 0.15,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Cyprinus carpio",
+    "nomEspece": "Carpe commune",
+    "tailleMin": 177,
+    "tailleMax": 750,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 53,
+        "x": 401.9,
+        "y": 345.9,
+        "r": 1.06,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 67,
+        "x": 422.9,
+        "y": 330.1,
+        "r": 1.19,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 21,
+        "x": 443.8,
+        "y": 314.3,
+        "r": 0.67,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 774,
+        "x": 464.8,
+        "y": 298.4,
+        "r": 4.04,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 476,
+        "x": 485.7,
+        "y": 282.6,
+        "r": 3.17,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 670,
+        "x": 506.7,
+        "y": 266.8,
+        "r": 3.76,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 437,
+        "x": 527.6,
+        "y": 251,
+        "r": 3.04,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 234,
+        "x": 548.6,
+        "y": 235.2,
+        "r": 2.22,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 23,
+        "x": 569.5,
+        "y": 219.3,
+        "r": 0.7,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Salvelinus namaycush",
+    "nomEspece": "Touladi",
+    "tailleMin": 340,
+    "tailleMax": 715,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 1,
+        "x": 471,
+        "y": 307.5,
+        "r": 0.15,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 6,
+        "x": 493.3,
+        "y": 293.7,
+        "r": 0.36,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1,
+        "x": 515.6,
+        "y": 279.8,
+        "r": 0.15,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1,
+        "x": 560.2,
+        "y": 252.2,
+        "r": 0.15,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 2,
+        "x": 582.6,
+        "y": 238.4,
+        "r": 0.21,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Oncorhynchus kisutch",
+    "nomEspece": "Saumon coho",
+    "tailleMin": 452,
+    "tailleMax": 712,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1980,
+        "valeur": 1,
+        "x": 499.8,
+        "y": 305.4,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 2,
+        "x": 523.3,
+        "y": 293.7,
+        "r": 0.21,
+        "couleur": "#fcbba1"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Ictalurus punctatus",
+    "nomEspece": "Barbue de rivière",
+    "tailleMin": 325,
+    "tailleMax": 676,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 418,
+        "x": 407.3,
+        "y": 355.6,
+        "r": 2.97,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 798,
+        "x": 431.8,
+        "y": 346.1,
+        "r": 4.11,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 167,
+        "x": 456.3,
+        "y": 336.6,
+        "r": 1.88,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 719,
+        "x": 480.7,
+        "y": 327.1,
+        "r": 3.9,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 2141,
+        "x": 505.2,
+        "y": 317.6,
+        "r": 6.73,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 2579,
+        "x": 529.7,
+        "y": 308.1,
+        "r": 7.38,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 2635,
+        "x": 554.2,
+        "y": 298.7,
+        "r": 7.46,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 2233,
+        "x": 578.6,
+        "y": 289.2,
+        "r": 6.87,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 1142,
+        "x": 603.1,
+        "y": 279.7,
+        "r": 4.91,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Salmo trutta",
+    "nomEspece": "Truite brune",
+    "tailleMin": 156,
+    "tailleMax": 639,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 34,
+        "x": 484.2,
+        "y": 337.5,
+        "r": 0.85,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 114,
+        "x": 509.5,
+        "y": 330.3,
+        "r": 1.55,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 72,
+        "x": 534.7,
+        "y": 323.1,
+        "r": 1.23,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 23,
+        "x": 560,
+        "y": 316,
+        "r": 0.7,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 3,
+        "x": 585.2,
+        "y": 308.8,
+        "r": 0.25,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 3,
+        "x": 610.5,
+        "y": 301.6,
+        "r": 0.25,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Alosa sapidissima",
+    "nomEspece": "Alose savoureuse",
+    "tailleMin": 108,
+    "tailleMax": 612,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 5,
+        "x": 409.3,
+        "y": 362.7,
+        "r": 0.33,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 96,
+        "x": 460.9,
+        "y": 353,
+        "r": 1.42,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 125,
+        "x": 486.7,
+        "y": 348.2,
+        "r": 1.63,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 121,
+        "x": 512.5,
+        "y": 343.4,
+        "r": 1.6,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 238,
+        "x": 538.3,
+        "y": 338.5,
+        "r": 2.24,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 719,
+        "x": 564.1,
+        "y": 333.7,
+        "r": 3.9,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 631,
+        "x": 589.9,
+        "y": 328.9,
+        "r": 3.65,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 348,
+        "x": 615.7,
+        "y": 324.1,
+        "r": 2.71,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Moxostoma valenciennesi",
+    "nomEspece": "Chevalier jaune",
+    "tailleMin": 522,
+    "tailleMax": 611,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1980,
+        "valeur": 1,
+        "x": 514.4,
+        "y": 356.6,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 3,
+        "x": 566.7,
+        "y": 351.8,
+        "r": 0.25,
+        "couleur": "#fc9272"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Moxostoma anisurum",
+    "nomEspece": "Chevalier blanc",
+    "tailleMin": 400,
+    "tailleMax": 580,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 75,
+        "x": 462.5,
+        "y": 370,
+        "r": 1.26,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 66,
+        "x": 488.8,
+        "y": 370,
+        "r": 1.18,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 141,
+        "x": 515,
+        "y": 370,
+        "r": 1.73,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 130,
+        "x": 541.3,
+        "y": 370,
+        "r": 1.66,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 60,
+        "x": 567.5,
+        "y": 370,
+        "r": 1.13,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 50,
+        "x": 593.8,
+        "y": 370,
+        "r": 1.03,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 44,
+        "x": 620,
+        "y": 370,
+        "r": 0.96,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Sander vitreus",
+    "nomEspece": "Doré jaune",
+    "tailleMin": 272,
+    "tailleMax": 572,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 26,
+        "x": 409.8,
+        "y": 373.7,
+        "r": 0.74,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 4,
+        "x": 436,
+        "y": 376.1,
+        "r": 0.29,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 110,
+        "x": 462.1,
+        "y": 378.5,
+        "r": 1.52,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 1563,
+        "x": 488.2,
+        "y": 381,
+        "r": 5.75,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 2786,
+        "x": 514.4,
+        "y": 383.4,
+        "r": 7.67,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 2888,
+        "x": 540.5,
+        "y": 385.8,
+        "r": 7.81,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 2354,
+        "x": 566.7,
+        "y": 388.2,
+        "r": 7.05,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1751,
+        "x": 592.8,
+        "y": 390.6,
+        "r": 6.08,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 764,
+        "x": 618.9,
+        "y": 393.1,
+        "r": 4.02,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Aplodinotus grunniens",
+    "nomEspece": "Malachigan",
+    "tailleMin": 372,
+    "tailleMax": 562,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 13,
+        "x": 486.7,
+        "y": 391.8,
+        "r": 0.52,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 36,
+        "x": 512.5,
+        "y": 396.6,
+        "r": 0.87,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 89,
+        "x": 538.3,
+        "y": 401.5,
+        "r": 1.37,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 54,
+        "x": 564.1,
+        "y": 406.3,
+        "r": 1.07,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 27,
+        "x": 589.9,
+        "y": 411.1,
+        "r": 0.76,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 45,
+        "x": 615.7,
+        "y": 415.9,
+        "r": 0.98,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Morone saxatilis",
+    "nomEspece": "Bar rayé",
+    "tailleMin": 101,
+    "tailleMax": 538,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 4,
+        "x": 408.5,
+        "y": 380.9,
+        "r": 0.29,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 38,
+        "x": 433.7,
+        "y": 388.1,
+        "r": 0.9,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 2,
+        "x": 459,
+        "y": 395.3,
+        "r": 0.21,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1,
+        "x": 509.5,
+        "y": 409.7,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 77,
+        "x": 560,
+        "y": 424,
+        "r": 1.28,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 429,
+        "x": 585.2,
+        "y": 431.2,
+        "r": 3.01,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 487,
+        "x": 610.5,
+        "y": 438.4,
+        "r": 3.21,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Carpiodes cyprinus",
+    "nomEspece": "Couette",
+    "tailleMin": 114,
+    "tailleMax": 533,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 16,
+        "x": 480.7,
+        "y": 412.9,
+        "r": 0.58,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 33,
+        "x": 505.2,
+        "y": 422.4,
+        "r": 0.84,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 54,
+        "x": 529.7,
+        "y": 431.9,
+        "r": 1.07,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 19,
+        "x": 554.2,
+        "y": 441.3,
+        "r": 0.63,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 25,
+        "x": 578.6,
+        "y": 450.8,
+        "r": 0.73,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 20,
+        "x": 603.1,
+        "y": 460.3,
+        "r": 0.65,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Tinca tinca",
+    "nomEspece": "Tanche",
+    "tailleMin": 170,
+    "tailleMax": 520,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 2010,
+        "valeur": 35,
+        "x": 570.3,
+        "y": 469.7,
+        "r": 0.86,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 37,
+        "x": 593.8,
+        "y": 481.4,
+        "r": 0.88,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Lota lota",
+    "nomEspece": "Lotte",
+    "tailleMin": 293,
+    "tailleMax": 505,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 15,
+        "x": 404,
+        "y": 391.1,
+        "r": 0.56,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 65,
+        "x": 448.6,
+        "y": 418.7,
+        "r": 1.17,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 666,
+        "x": 471,
+        "y": 432.5,
+        "r": 3.75,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1318,
+        "x": 493.3,
+        "y": 446.3,
+        "r": 5.28,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 549,
+        "x": 515.6,
+        "y": 460.2,
+        "r": 3.41,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 193,
+        "x": 537.9,
+        "y": 474,
+        "r": 2.02,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 233,
+        "x": 560.2,
+        "y": 487.8,
+        "r": 2.22,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 84,
+        "x": 582.6,
+        "y": 501.6,
+        "r": 1.33,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Esox niger",
+    "nomEspece": "Brochet maillé",
+    "tailleMin": 310,
+    "tailleMax": 500,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 1,
+        "x": 443.8,
+        "y": 425.7,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Catostomus catostomus",
+    "nomEspece": "Meunier rouge",
+    "tailleMin": 184,
+    "tailleMax": 496,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 1611,
+        "x": 457.8,
+        "y": 450,
+        "r": 5.83,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 3029,
+        "x": 477.2,
+        "y": 467.7,
+        "r": 8,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 2415,
+        "x": 496.6,
+        "y": 485.4,
+        "r": 7.14,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 1523,
+        "x": 516,
+        "y": 503.1,
+        "r": 5.67,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1546,
+        "x": 535.4,
+        "y": 520.7,
+        "r": 5.72,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 591,
+        "x": 554.8,
+        "y": 538.4,
+        "r": 3.53,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Moxostoma macrolepidotum",
+    "nomEspece": "Chevalier rouge",
+    "tailleMin": 184,
+    "tailleMax": 496,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 97,
+        "x": 432.3,
+        "y": 438.4,
+        "r": 1.43,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 88,
+        "x": 450,
+        "y": 457.8,
+        "r": 1.36,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 270,
+        "x": 467.7,
+        "y": 477.2,
+        "r": 2.39,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1069,
+        "x": 485.4,
+        "y": 496.6,
+        "r": 4.75,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 1332,
+        "x": 503.1,
+        "y": 516,
+        "r": 5.31,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1061,
+        "x": 520.7,
+        "y": 535.4,
+        "r": 4.73,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 504,
+        "x": 538.4,
+        "y": 554.8,
+        "r": 3.26,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Oncorhynchus mykiss",
+    "nomEspece": "Truite-arc-en-ciel",
+    "tailleMin": 136,
+    "tailleMax": 470,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 151,
+        "x": 441.6,
+        "y": 464.8,
+        "r": 1.79,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 367,
+        "x": 457.4,
+        "y": 485.7,
+        "r": 2.78,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 227,
+        "x": 473.2,
+        "y": 506.7,
+        "r": 2.19,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 242,
+        "x": 489,
+        "y": 527.6,
+        "r": 2.26,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 84,
+        "x": 504.8,
+        "y": 548.6,
+        "r": 1.33,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 10,
+        "x": 520.7,
+        "y": 569.5,
+        "r": 0.46,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Catostomus commersonii",
+    "nomEspece": "Meunier noir",
+    "tailleMin": 293,
+    "tailleMax": 450,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 571,
+        "x": 432.5,
+        "y": 471,
+        "r": 3.47,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1342,
+        "x": 446.3,
+        "y": 493.3,
+        "r": 5.32,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 2153,
+        "x": 460.2,
+        "y": 515.6,
+        "r": 6.74,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 2137,
+        "x": 474,
+        "y": 537.9,
+        "r": 6.72,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1412,
+        "x": 487.8,
+        "y": 560.2,
+        "r": 5.46,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 806,
+        "x": 501.6,
+        "y": 582.6,
+        "r": 4.13,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Sander canadensis",
+    "nomEspece": "Doré noir",
+    "tailleMin": 277,
+    "tailleMax": 450,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 389,
+        "x": 387.8,
+        "y": 405.8,
+        "r": 2.87,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 337,
+        "x": 399.5,
+        "y": 429.3,
+        "r": 2.67,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 49,
+        "x": 411.2,
+        "y": 452.8,
+        "r": 1.02,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 720,
+        "x": 422.9,
+        "y": 476.3,
+        "r": 3.9,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1372,
+        "x": 434.6,
+        "y": 499.8,
+        "r": 5.38,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1090,
+        "x": 446.3,
+        "y": 523.3,
+        "r": 4.8,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 1121,
+        "x": 458,
+        "y": 546.8,
+        "r": 4.87,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 733,
+        "x": 469.7,
+        "y": 570.3,
+        "r": 3.94,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 402,
+        "x": 481.4,
+        "y": 593.8,
+        "r": 2.91,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Coregonus clupeaformis",
+    "nomEspece": "Grand corégone",
+    "tailleMin": 214,
+    "tailleMax": 448,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 42,
+        "x": 384.4,
+        "y": 407.3,
+        "r": 0.94,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 4,
+        "x": 393.9,
+        "y": 431.8,
+        "r": 0.29,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 33,
+        "x": 403.4,
+        "y": 456.3,
+        "r": 0.84,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 379,
+        "x": 412.9,
+        "y": 480.7,
+        "r": 2.83,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1167,
+        "x": 422.4,
+        "y": 505.2,
+        "r": 4.97,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1595,
+        "x": 431.9,
+        "y": 529.7,
+        "r": 5.81,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 998,
+        "x": 441.3,
+        "y": 554.2,
+        "r": 4.59,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 376,
+        "x": 450.8,
+        "y": 578.6,
+        "r": 2.82,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 98,
+        "x": 460.3,
+        "y": 603.1,
+        "r": 1.44,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Micropterus dolomieu",
+    "nomEspece": "Achigan à petite bouche",
+    "tailleMin": 216,
+    "tailleMax": 446,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 15,
+        "x": 380.9,
+        "y": 408.5,
+        "r": 0.56,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 7,
+        "x": 388.1,
+        "y": 433.7,
+        "r": 0.38,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 11,
+        "x": 395.3,
+        "y": 459,
+        "r": 0.48,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 635,
+        "x": 402.5,
+        "y": 484.2,
+        "r": 3.66,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1891,
+        "x": 409.7,
+        "y": 509.5,
+        "r": 6.32,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1883,
+        "x": 416.9,
+        "y": 534.7,
+        "r": 6.31,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 2068,
+        "x": 424,
+        "y": 560,
+        "r": 6.61,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1725,
+        "x": 431.2,
+        "y": 585.2,
+        "r": 6.04,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 666,
+        "x": 438.4,
+        "y": 610.5,
+        "r": 3.75,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Dorosoma cepedianum",
+    "nomEspece": "Alose à gésier",
+    "tailleMin": 155,
+    "tailleMax": 433,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 236,
+        "x": 391.8,
+        "y": 486.7,
+        "r": 2.23,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 243,
+        "x": 396.6,
+        "y": 512.5,
+        "r": 2.27,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 141,
+        "x": 401.5,
+        "y": 538.3,
+        "r": 1.73,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 58,
+        "x": 406.3,
+        "y": 564.1,
+        "r": 1.11,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 14,
+        "x": 411.1,
+        "y": 589.9,
+        "r": 0.54,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 8,
+        "x": 415.9,
+        "y": 615.7,
+        "r": 0.41,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Micropterus salmoides",
+    "nomEspece": "Achigan à grande bouche",
+    "tailleMin": 94,
+    "tailleMax": 358,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 1,
+        "x": 373.7,
+        "y": 409.8,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 3,
+        "x": 381,
+        "y": 488.2,
+        "r": 0.25,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 6,
+        "x": 383.4,
+        "y": 514.4,
+        "r": 0.36,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 7,
+        "x": 385.8,
+        "y": 540.5,
+        "r": 0.38,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 12,
+        "x": 388.2,
+        "y": 566.7,
+        "r": 0.5,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 3,
+        "x": 390.6,
+        "y": 592.8,
+        "r": 0.25,
+        "couleur": "#ef3b2c"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Morone chrysops",
+    "nomEspece": "Bar blanc",
+    "tailleMin": 288,
+    "tailleMax": 355,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 1,
+        "x": 370,
+        "y": 462.5,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 36,
+        "x": 370,
+        "y": 488.8,
+        "r": 0.87,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 16,
+        "x": 370,
+        "y": 515,
+        "r": 0.58,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 10,
+        "x": 370,
+        "y": 541.3,
+        "r": 0.46,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 3,
+        "x": 370,
+        "y": 567.5,
+        "r": 0.25,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 1,
+        "x": 370,
+        "y": 620,
+        "r": 0.15,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Hiodon tergisus",
+    "nomEspece": "Laquaiche argentée",
+    "tailleMin": 263,
+    "tailleMax": 354,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1950,
+        "valeur": 1,
+        "x": 363.9,
+        "y": 436,
+        "r": 0.15,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 9,
+        "x": 361.5,
+        "y": 462.1,
+        "r": 0.44,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 210,
+        "x": 359,
+        "y": 488.2,
+        "r": 2.11,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 247,
+        "x": 356.6,
+        "y": 514.4,
+        "r": 2.28,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 114,
+        "x": 354.2,
+        "y": 540.5,
+        "r": 1.55,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 146,
+        "x": 351.8,
+        "y": 566.7,
+        "r": 1.76,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 152,
+        "x": 349.4,
+        "y": 592.8,
+        "r": 1.79,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 144,
+        "x": 346.9,
+        "y": 618.9,
+        "r": 1.74,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Salvelinus fontinalis",
+    "nomEspece": "Omble de fontaine",
+    "tailleMin": 148,
+    "tailleMax": 320,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 31,
+        "x": 348.2,
+        "y": 486.7,
+        "r": 0.81,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 94,
+        "x": 343.4,
+        "y": 512.5,
+        "r": 1.41,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 50,
+        "x": 338.5,
+        "y": 538.3,
+        "r": 1.03,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 22,
+        "x": 333.7,
+        "y": 564.1,
+        "r": 0.68,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 12,
+        "x": 328.9,
+        "y": 589.9,
+        "r": 0.5,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 15,
+        "x": 324.1,
+        "y": 615.7,
+        "r": 0.56,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Semotilus corporalis",
+    "nomEspece": "Ouitouche",
+    "tailleMin": 109,
+    "tailleMax": 320,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 104,
+        "x": 337.5,
+        "y": 484.2,
+        "r": 1.48,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 131,
+        "x": 330.3,
+        "y": 509.5,
+        "r": 1.66,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 42,
+        "x": 323.1,
+        "y": 534.7,
+        "r": 0.94,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 17,
+        "x": 316,
+        "y": 560,
+        "r": 0.6,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 2,
+        "x": 301.6,
+        "y": 610.5,
+        "r": 0.21,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Ichthyomyzon unicuspis",
+    "nomEspece": "Lamproie argentée",
+    "tailleMin": 188,
+    "tailleMax": 315,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 3,
+        "x": 336.6,
+        "y": 456.3,
+        "r": 0.25,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 2,
+        "x": 327.1,
+        "y": 480.7,
+        "r": 0.21,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 8,
+        "x": 308.1,
+        "y": 529.7,
+        "r": 0.41,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 29,
+        "x": 298.7,
+        "y": 554.2,
+        "r": 0.78,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 20,
+        "x": 289.2,
+        "y": 578.6,
+        "r": 0.65,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 22,
+        "x": 279.7,
+        "y": 603.1,
+        "r": 0.68,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Alosa aestivalis",
+    "nomEspece": "Alose d'été",
+    "tailleMin": 260,
+    "tailleMax": 300,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 2000,
+        "valeur": 1,
+        "x": 282,
+        "y": 546.8,
+        "r": 0.15,
+        "couleur": "#fc9272"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Ameiurus nebulosus",
+    "nomEspece": "Barbotte brune",
+    "tailleMin": 224,
+    "tailleMax": 300,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 24,
+        "x": 348.9,
+        "y": 404,
+        "r": 0.71,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 13,
+        "x": 321.3,
+        "y": 448.6,
+        "r": 0.52,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 252,
+        "x": 307.5,
+        "y": 471,
+        "r": 2.31,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 283,
+        "x": 293.7,
+        "y": 493.3,
+        "r": 2.45,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 180,
+        "x": 279.8,
+        "y": 515.6,
+        "r": 1.95,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 120,
+        "x": 266,
+        "y": 537.9,
+        "r": 1.59,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 20,
+        "x": 252.2,
+        "y": 560.2,
+        "r": 0.65,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 19,
+        "x": 238.4,
+        "y": 582.6,
+        "r": 0.63,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Coregonus artedi",
+    "nomEspece": "Cisco de lac",
+    "tailleMin": 155,
+    "tailleMax": 300,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 2020,
+        "valeur": 3,
+        "x": 219.3,
+        "y": 569.5,
+        "r": 0.25,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Pomoxis nigromaculatus",
+    "nomEspece": "Marigane noire",
+    "tailleMin": 76,
+    "tailleMax": 289,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 297,
+        "x": 290,
+        "y": 457.8,
+        "r": 2.51,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 1674,
+        "x": 272.3,
+        "y": 477.2,
+        "r": 5.95,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 674,
+        "x": 254.6,
+        "y": 496.6,
+        "r": 3.77,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 65,
+        "x": 236.9,
+        "y": 516,
+        "r": 1.17,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 234,
+        "x": 219.3,
+        "y": 535.4,
+        "r": 2.22,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 20,
+        "x": 201.6,
+        "y": 554.8,
+        "r": 0.65,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Morone americana",
+    "nomEspece": "Baret",
+    "tailleMin": 206,
+    "tailleMax": 271,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 1,
+        "x": 301.6,
+        "y": 432.3,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 534,
+        "x": 282.2,
+        "y": 450,
+        "r": 3.36,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 508,
+        "x": 262.8,
+        "y": 467.7,
+        "r": 3.28,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 441,
+        "x": 243.4,
+        "y": 485.4,
+        "r": 3.05,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 1157,
+        "x": 224,
+        "y": 503.1,
+        "r": 4.94,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1377,
+        "x": 204.6,
+        "y": 520.7,
+        "r": 5.39,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 681,
+        "x": 185.2,
+        "y": 538.4,
+        "r": 3.79,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Carassius auratus",
+    "nomEspece": "Poisson rouge",
+    "tailleMin": 178,
+    "tailleMax": 252,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1980,
+        "valeur": 1,
+        "x": 254.3,
+        "y": 457.4,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1,
+        "x": 233.3,
+        "y": 473.2,
+        "r": 0.15,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 1,
+        "x": 212.4,
+        "y": 489,
+        "r": 0.15,
+        "couleur": "#fc9272"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Microgadus tomcod",
+    "nomEspece": "Poulamon Atlantique",
+    "tailleMin": 162,
+    "tailleMax": 245,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 75,
+        "x": 291.4,
+        "y": 418.7,
+        "r": 1.26,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 722,
+        "x": 269,
+        "y": 432.5,
+        "r": 3.91,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 807,
+        "x": 246.7,
+        "y": 446.3,
+        "r": 4.13,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 147,
+        "x": 224.4,
+        "y": 460.2,
+        "r": 1.76,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 100,
+        "x": 202.1,
+        "y": 474,
+        "r": 1.45,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 69,
+        "x": 179.8,
+        "y": 487.8,
+        "r": 1.21,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 26,
+        "x": 157.4,
+        "y": 501.6,
+        "r": 0.74,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Perca flavescens",
+    "nomEspece": "Perchaude",
+    "tailleMin": 139,
+    "tailleMax": 232,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 98,
+        "x": 287.2,
+        "y": 411.2,
+        "r": 1.44,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 1564,
+        "x": 263.7,
+        "y": 422.9,
+        "r": 5.75,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 2786,
+        "x": 240.2,
+        "y": 434.6,
+        "r": 7.67,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 2189,
+        "x": 216.7,
+        "y": 446.3,
+        "r": 6.8,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 1035,
+        "x": 193.2,
+        "y": 458,
+        "r": 4.68,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 335,
+        "x": 169.7,
+        "y": 469.7,
+        "r": 2.66,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 90,
+        "x": 146.2,
+        "y": 481.4,
+        "r": 1.38,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Osmerus mordax",
+    "nomEspece": "Éperlan arc-en-ciel",
+    "tailleMin": 36,
+    "tailleMax": 228,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Élevé",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 426,
+        "x": 332.7,
+        "y": 384.4,
+        "r": 3,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1950,
+        "valeur": 599,
+        "x": 308.2,
+        "y": 393.9,
+        "r": 3.56,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1960,
+        "valeur": 67,
+        "x": 283.7,
+        "y": 403.4,
+        "r": 1.19,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 345,
+        "x": 259.3,
+        "y": 412.9,
+        "r": 2.7,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 401,
+        "x": 234.8,
+        "y": 422.4,
+        "r": 2.91,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 129,
+        "x": 210.3,
+        "y": 431.9,
+        "r": 1.65,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 105,
+        "x": 185.8,
+        "y": 441.3,
+        "r": 1.49,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 9,
+        "x": 161.4,
+        "y": 450.8,
+        "r": 0.44,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 29,
+        "x": 136.9,
+        "y": 460.3,
+        "r": 0.78,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Ambloplites rupestris",
+    "nomEspece": "Crapet de roche",
+    "tailleMin": 105,
+    "tailleMax": 212,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 144,
+        "x": 255.8,
+        "y": 402.5,
+        "r": 1.74,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 469,
+        "x": 230.5,
+        "y": 409.7,
+        "r": 3.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 598,
+        "x": 205.3,
+        "y": 416.9,
+        "r": 3.55,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 582,
+        "x": 180,
+        "y": 424,
+        "r": 3.51,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 136,
+        "x": 154.8,
+        "y": 431.2,
+        "r": 1.7,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 65,
+        "x": 129.5,
+        "y": 438.4,
+        "r": 1.17,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Alosa pseudoharengus",
+    "nomEspece": "Gaspareau",
+    "tailleMin": 98,
+    "tailleMax": 208,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Faible",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 6,
+        "x": 279.1,
+        "y": 387,
+        "r": 0.36,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 282,
+        "x": 253.3,
+        "y": 391.8,
+        "r": 2.44,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 273,
+        "x": 227.5,
+        "y": 396.6,
+        "r": 2.4,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 51,
+        "x": 201.7,
+        "y": 401.5,
+        "r": 1.04,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 75,
+        "x": 175.9,
+        "y": 406.3,
+        "r": 1.26,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 89,
+        "x": 150.1,
+        "y": 411.1,
+        "r": 1.37,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 171,
+        "x": 124.3,
+        "y": 415.9,
+        "r": 1.9,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Lepomis macrochirus",
+    "nomEspece": "Crapet arlequin",
+    "tailleMin": 178,
+    "tailleMax": 203,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1980,
+        "valeur": 3,
+        "x": 225.6,
+        "y": 383.4,
+        "r": 0.25,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 1,
+        "x": 199.5,
+        "y": 385.8,
+        "r": 0.15,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 4,
+        "x": 147.2,
+        "y": 390.6,
+        "r": 0.29,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 1,
+        "x": 121.1,
+        "y": 393.1,
+        "r": 0.15,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Lepomis gibbosus",
+    "nomEspece": "Crapet-soleil",
+    "tailleMin": 97,
+    "tailleMax": 202,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Moyen",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 1,
+        "x": 277.5,
+        "y": 370,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 79,
+        "x": 251.3,
+        "y": 370,
+        "r": 1.29,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 222,
+        "x": 225,
+        "y": 370,
+        "r": 2.17,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 97,
+        "x": 198.8,
+        "y": 370,
+        "r": 1.43,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 24,
+        "x": 172.5,
+        "y": 370,
+        "r": 0.71,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 2,
+        "x": 146.3,
+        "y": 370,
+        "r": 0.21,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 13,
+        "x": 120,
+        "y": 370,
+        "r": 0.52,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Noturus flavus",
+    "nomEspece": "Chat-fou des rapides",
+    "tailleMin": 51,
+    "tailleMax": 200,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1940,
+        "valeur": 1,
+        "x": 330.2,
+        "y": 366.3,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 27,
+        "x": 251.8,
+        "y": 359,
+        "r": 0.76,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 31,
+        "x": 225.6,
+        "y": 356.6,
+        "r": 0.81,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 17,
+        "x": 199.5,
+        "y": 354.2,
+        "r": 0.6,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 13,
+        "x": 173.3,
+        "y": 351.8,
+        "r": 0.52,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 5,
+        "x": 147.2,
+        "y": 349.4,
+        "r": 0.33,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 1,
+        "x": 121.1,
+        "y": 346.9,
+        "r": 0.15,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Notemigonus crysoleucas",
+    "nomEspece": "Méné jaune",
+    "tailleMin": 103,
+    "tailleMax": 145,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 3,
+        "x": 253.3,
+        "y": 348.2,
+        "r": 0.25,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 15,
+        "x": 227.5,
+        "y": 343.4,
+        "r": 0.56,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 13,
+        "x": 201.7,
+        "y": 338.5,
+        "r": 0.52,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 29,
+        "x": 175.9,
+        "y": 333.7,
+        "r": 0.78,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 5,
+        "x": 150.1,
+        "y": 328.9,
+        "r": 0.33,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 2,
+        "x": 124.3,
+        "y": 324.1,
+        "r": 0.21,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Luxilus cornutus",
+    "nomEspece": "Méné à nageoires rouges",
+    "tailleMin": 63,
+    "tailleMax": 142,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1980,
+        "valeur": 2,
+        "x": 230.5,
+        "y": 330.3,
+        "r": 0.21,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 9,
+        "x": 205.3,
+        "y": 323.1,
+        "r": 0.44,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 3,
+        "x": 180,
+        "y": 316,
+        "r": 0.25,
+        "couleur": "#fc9272"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Ichthyomyzon fossor",
+    "nomEspece": "Lamproie du Nord",
+    "tailleMin": 127,
+    "tailleMax": 140,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "précaire",
+    "interetPeche": "Interdit",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 171,
+        "x": 259.3,
+        "y": 327.1,
+        "r": 1.9,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 670,
+        "x": 234.8,
+        "y": 317.6,
+        "r": 3.76,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 147,
+        "x": 210.3,
+        "y": 308.1,
+        "r": 1.76,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 21,
+        "x": 185.8,
+        "y": 298.7,
+        "r": 0.67,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 26,
+        "x": 161.4,
+        "y": 289.2,
+        "r": 0.74,
+        "couleur": "#ef3b2c"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Percina caprodes",
+    "nomEspece": "Fouille-roche zébré",
+    "tailleMin": 45,
+    "tailleMax": 135,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 56,
+        "x": 287.2,
+        "y": 328.8,
+        "r": 1.09,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 7,
+        "x": 263.7,
+        "y": 317.1,
+        "r": 0.38,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 10,
+        "x": 240.2,
+        "y": 305.4,
+        "r": 0.46,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 24,
+        "x": 216.7,
+        "y": 293.7,
+        "r": 0.71,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 17,
+        "x": 193.2,
+        "y": 282,
+        "r": 0.6,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 3,
+        "x": 169.7,
+        "y": 270.3,
+        "r": 0.25,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 2,
+        "x": 146.2,
+        "y": 258.6,
+        "r": 0.21,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Neogobius melanostomus",
+    "nomEspece": "Gobie à tâches noires",
+    "tailleMin": 30,
+    "tailleMax": 123,
+    "exotiqueMELCCFP": "oui",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 2000,
+        "valeur": 12,
+        "x": 202.1,
+        "y": 266,
+        "r": 0.5,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 11,
+        "x": 179.8,
+        "y": 252.2,
+        "r": 0.48,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 10,
+        "x": 157.4,
+        "y": 238.4,
+        "r": 0.46,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Notropis hudsonius",
+    "nomEspece": "Méné à tâche noire",
+    "tailleMin": 40,
+    "tailleMax": 120,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1990,
+        "valeur": 11,
+        "x": 233.3,
+        "y": 266.8,
+        "r": 0.48,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 29,
+        "x": 212.4,
+        "y": 251,
+        "r": 0.78,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1,
+        "x": 191.4,
+        "y": 235.2,
+        "r": 0.15,
+        "couleur": "#ef3b2c"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Cottus bairdii",
+    "nomEspece": "Chabot tacheté",
+    "tailleMin": 40,
+    "tailleMax": 115,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 2000,
+        "valeur": 2,
+        "x": 224,
+        "y": 236.9,
+        "r": 0.21,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 1,
+        "x": 204.6,
+        "y": 219.3,
+        "r": 0.15,
+        "couleur": "#ef3b2c"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Margariscus margarita",
+    "nomEspece": "Mulet perlé",
+    "tailleMin": 75,
+    "tailleMax": 107,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 6,
+        "x": 290,
+        "y": 282.2,
+        "r": 0.36,
+        "couleur": "#deebf7"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Fundulus diaphanus",
+    "nomEspece": "Fondule barré",
+    "tailleMin": 44,
+    "tailleMax": 104,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1960,
+        "valeur": 1,
+        "x": 314.3,
+        "y": 296.2,
+        "r": 0.15,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1970,
+        "valeur": 16,
+        "x": 298.4,
+        "y": 275.2,
+        "r": 0.58,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 4,
+        "x": 266.8,
+        "y": 233.3,
+        "r": 0.29,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 8,
+        "x": 251,
+        "y": 212.4,
+        "r": 0.41,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 2,
+        "x": 235.2,
+        "y": 191.4,
+        "r": 0.21,
+        "couleur": "#ef3b2c"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Gasterosteus aculeatus",
+    "nomEspece": "Épinoche à trois épines",
+    "tailleMin": 39,
+    "tailleMax": 100,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1970,
+        "valeur": 8,
+        "x": 307.5,
+        "y": 269,
+        "r": 0.41,
+        "couleur": "#deebf7"
+      },
+      {
+        "decennie": 1980,
+        "valeur": 29,
+        "x": 293.7,
+        "y": 246.7,
+        "r": 0.78,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 1990,
+        "valeur": 29,
+        "x": 279.8,
+        "y": 224.4,
+        "r": 0.78,
+        "couleur": "#fcbba1"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 30,
+        "x": 266,
+        "y": 202.1,
+        "r": 0.8,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 10,
+        "x": 252.2,
+        "y": 179.8,
+        "r": 0.46,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 1,
+        "x": 238.4,
+        "y": 157.4,
+        "r": 0.15,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Notropis atherinoides",
+    "nomEspece": "Méné émeraude",
+    "tailleMin": 56,
+    "tailleMax": 87,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 2000,
+        "valeur": 1,
+        "x": 282,
+        "y": 193.2,
+        "r": 0.15,
+        "couleur": "#fc9272"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Percopsis omiscomaycus",
+    "nomEspece": "Omisco",
+    "tailleMin": 42,
+    "tailleMax": 82,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 2000,
+        "valeur": 7,
+        "x": 298.7,
+        "y": 185.8,
+        "r": 0.38,
+        "couleur": "#fc9272"
+      },
+      {
+        "decennie": 2010,
+        "valeur": 3,
+        "x": 289.2,
+        "y": 161.4,
+        "r": 0.25,
+        "couleur": "#ef3b2c"
+      },
+      {
+        "decennie": 2020,
+        "valeur": 5,
+        "x": 279.7,
+        "y": 136.9,
+        "r": 0.33,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Cottus ricei",
+    "nomEspece": "Chabot à tête plate",
+    "tailleMin": 50,
+    "tailleMax": 70,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1990,
+        "valeur": 1,
+        "x": 323.1,
+        "y": 205.3,
+        "r": 0.15,
+        "couleur": "#fcbba1"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Labidesthes sicculus",
+    "nomEspece": "Crayon d'argent",
+    "tailleMin": 31,
+    "tailleMax": 70,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 2020,
+        "valeur": 2,
+        "x": 324.1,
+        "y": 124.3,
+        "r": 0.21,
+        "couleur": "#67000d"
+      }
+    ]
+  },
+  {
+    "nomLatin": "Etheostoma nigrum",
+    "nomEspece": "Raseux-de-terre noir",
+    "tailleMin": 27,
+    "tailleMax": 68,
+    "exotiqueMELCCFP": "non",
+    "statutMELCCFP": "",
+    "interetPeche": "Aucun",
+    "cercles": [
+      {
+        "decennie": 1980,
+        "valeur": 4,
+        "x": 356.6,
+        "y": 225.6,
+        "r": 0.29,
+        "couleur": "#fcfcff"
+      },
+      {
+        "decennie": 2000,
+        "valeur": 6,
+        "x": 351.8,
+        "y": 173.3,
+        "r": 0.36,
+        "couleur": "#fc9272"
+      }
+    ]
+  }
+]
