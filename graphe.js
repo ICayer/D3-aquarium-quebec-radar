@@ -131,7 +131,7 @@ d3.json("radarJson.json").then((radarData) => {
     .data(radarData)
     .join("text")
     .attr("class", "radar-label")
-    .attr("font-size", "0.9em")
+    .attr("font-size", "0.65em")
     .style("cursor", "pointer")
     .style("font-family", "Viga")
     .attr("fill", "#f7f6e4")
